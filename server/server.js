@@ -1,3 +1,9 @@
+/**
+ * CineBook - Cinema Management & Ticketing Suite (Server Entry Point)
+ * Maintained by: Abinav (@abinavgt)
+ * Tech Stack: Node.js, Express.js, MongoDB, JWT Auth
+ */
+
 require("dotenv").config();
 
 const { validateEnv } = require("./config/env");

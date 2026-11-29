@@ -1,3 +1,9 @@
+/**
+ * CineBook - Client Application & Global Route Registry
+ * Maintained by: Abinav (@abinavgt)
+ * Tech Stack: React 18, React Router v6, Tailwind CSS
+ */
+
 import React, { lazy, Suspense } from "react";
 import { BrowserRouter as Router, Routes, Route, Link, Navigate, useLocation } from "react-router-dom";
 
