@@ -221,13 +221,6 @@ For demonstration and auditing purposes:
 
 ---
 
-## Contributors & Maintainers
-
-* **Abinav** ([@abinavgt](https://github.com/abinavgt)) - Project Maintainer & Repository Owner
-* **Vishal Sudha Arul** ([@VishalSudhaArul](https://github.com/VishalSudhaArul)) - Full-Stack Developer
-
----
-
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
